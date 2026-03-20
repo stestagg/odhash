@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Human-readable hashes using English words"
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Your Name", email = "you@example.com" }]
+authors = [{ name = "Steve Stagg", email = "stestagg@gmail.com" }]
 requires-python = ">=3.9"
 classifiers = [
     "License :: OSI Approved :: MIT License",
